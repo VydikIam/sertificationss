@@ -1,0 +1,33 @@
+[
+  {
+    "id": "app-001",
+    "customerName": "ООО Ромашка",
+    "contactPerson": "Иван Иванов",
+    "email": "ivan@romashka.com",
+    "phone": "+79001234567",
+    "serviceType": "Сертификация ТР ТС",
+    "message": "Необходим сертификат на партию детских игрушек.",
+    "status": "new",
+    "date": "2024-03-01T10:00:00Z"
+  },
+  {
+    "customerName": "",
+    "contactPerson": "вадим",
+    "email": "",
+    "phone": "+7 (995) 210-02-85",
+    "message": "отсосать мне надо ",
+    "id": "qtl95jlnd",
+    "status": "new",
+    "date": "2026-01-11T15:04:34.825Z"
+  },
+  {
+    "customerName": "ООО Альтер",
+    "contactPerson": "Вадимка",
+    "email": "",
+    "phone": "+7 (995) 210-02-83",
+    "message": "погладбте меня",
+    "id": "hs45w9mpo",
+    "status": "new",
+    "date": "2026-01-11T15:15:04.745Z"
+  }
+]
